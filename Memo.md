@@ -5,6 +5,9 @@
 - デザインクラスへの記述はあくまでボタンやフィールドの大きさだけ。レイアウトはpaddingやalignなどを用いて行う。
 - TextFieldは内部でmain.dartのthemeに設定したinputDecorationThemeを参照する
 
+# 設計
+- `model`: データの保持, `repository`: データに対する操作
+
 # 汎用
 - 共通部分とそうでない部分がどこなのか意識しながらモデリングする
 
