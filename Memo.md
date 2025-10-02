@@ -15,7 +15,7 @@
 - `Python -m venv venv`で環境作成？
 - `source ./venv/bin/activate`を実行し仮想環境を有効化？
 
-# API
+# サーバーサイド
 - ブラウザのURLはGET専用
 - POSTする際のRiquest.bodyにJSON形式のデータを格納できる
 - @アノテーションによって指定されたエンドポイントメソッドの引数はリクエストのデータを格納できる形式である必要がある
@@ -31,9 +31,21 @@ class User(Base):
     email = Column(VARCHAR(100))
     password = Column(LargeBinary)
 ```
+- JWT: ユーザー情報をまとめて暗号化した鍵の様なもの？
+> - ヘッダー(暗号化アルゴリズム、認証方法など)、データ、署名をまとめてエンコードしてトークン化
+> - ユーザーのリクエストに毎回トークンを含める
 - Baseを継承したクラスがテーブルを表す？
 
+# riverpod
+```dart
+@riverpod
+AuthRemoteRepository authRemoteRepository(AuthRemoteRepositoryRef ref) {
+  return AuthRemoteRepository();
+}
+```
+なぜか`AuthRemoteRepositoryRef`が生成されないので`Ref`で代用
 ### 要勉強
 - themeの使い方
 > - scaffoldBackgroundColorとか
 - RichText
+- JWT
