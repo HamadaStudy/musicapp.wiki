@@ -44,6 +44,7 @@ AuthRemoteRepository authRemoteRepository(AuthRemoteRepositoryRef ref) {
 }
 ```
 なぜか`AuthRemoteRepositoryRef`が生成されないので`Ref`で代用
+Riverpodの`.select((val) => hoge)`は、右辺の値`hoge`が変化した時にのみ、ウィジェット（または他のプロバイダ）の**リビルド（再構築）**を行うための処理
 ### 要勉強
 - themeの使い方
 > - scaffoldBackgroundColorとか
