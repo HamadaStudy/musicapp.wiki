@@ -15,6 +15,9 @@
 - `Python -m venv venv`で環境作成？
 - `source ./venv/bin/activate`を実行し仮想環境を有効化？
 
+## Windowsの場合
+- `Set-ExecutionPolicy RemoteSigned -Scope CurrentUser`
+
 # サーバーサイド
 - ブラウザのURLはGET専用
 - POSTする際のRiquest.bodyにJSON形式のデータを格納できる
